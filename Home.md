@@ -1,6 +1,5 @@
 # Welcome to the ExamplerinoUnitino wiki!
 
-## Pages
+This is an unstructured collection of stuff that someone should know about Unity :)
 
-1. [Event Management](Events)
-1. [Transform Component](TransformandMovement)
+To the right, you find all the available pages
