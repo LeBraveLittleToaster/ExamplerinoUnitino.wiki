@@ -19,3 +19,24 @@ This event can then be invoked (published) by calling:
 ```
 onSomeEvent?.Invoke("some string", 1234);
 ```
+
+1..n consumer(s) can then subscribe to the event by registering a function with the same signature, which is called when the event is published.
+
+The event is registered by calling:
+
+```
+public class SomeSubscriber {
+
+   public void Awake(){
+       SomePublisher.onSomeEvent += OnSomeEventCallbackFunc; //subscribe
+   }
+
+   void OnDisable(){
+       SomePublisher.onSomeEvent -= OnSomeEventCallbackFunc; //unsubscribe if disabled or destroyed
+   }
+
+   public void OnSomeEventCallbackFunc(String p1, int p2){
+       //do something with the result, function is called when event published
+   }
+}
+```
