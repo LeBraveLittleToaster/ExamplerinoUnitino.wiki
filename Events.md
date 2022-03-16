@@ -25,7 +25,7 @@ onSomeEvent?.Invoke("some string", 1234);
 The event is registered by calling:
 
 ```
-public class SomeSubscriber {
+public class SomeSubscriber : MonoBehaviour  {
 
    public void Awake(){
        SomePublisher.onSomeEvent += OnSomeEventCallbackFunc; //subscribe
