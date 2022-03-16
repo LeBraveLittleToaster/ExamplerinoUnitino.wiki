@@ -11,7 +11,7 @@ A script, that want to make publish an event defines it in is class with the two
 ```
 public class SomePublisher : MonoBehaviour {
    public delegate void OnSomeEvent(string parameter1, int parameter2); //paramters of this delegate can be changed to your events needs
-   public static OnSomeEvent onSomeEvent;
+   public static event OnSomeEvent onSomeEvent;
 }
 ```
 This event can then be invoked (published) by calling:
